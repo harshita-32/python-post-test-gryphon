@@ -1,0 +1,26 @@
+import os
+file = open("employees.txt","w")
+file.write("Amit - 250000/n")
+file.write("Sneha - 300000/n")
+file.write("Vikas - 350000/n")
+file.write("Pooja - 280000/n")
+file.write("Rahul - 320000/n")
+file.close()
+print("Initial File Data:")
+file = open("employees.txt", "r")
+print(file.read())
+file.close()
+
+file = open("employees.txt", "a")
+file.write("Neha - 200000")
+file.write("Karan - 450000")
+file.close()
+
+print("/nUpdated File Data:")
+file = open("employees.txt", "r")
+print(file.read())
+file.close()
+if os.path.exists("employees.txt"):
+    print("File exists")
+os.remove("employees.txt")
+print("file deleted successfully")    
